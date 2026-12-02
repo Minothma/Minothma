@@ -147,20 +147,20 @@ An ESP32-based battery health monitoring system featuring automated charging and
 
 ## Selected Certifications
 
-- Cloud Essentials — IBM
-- Python for Data Science — IBM
-- SQL and Relational Databases 101 — IBM
-- SQL (Advanced) — HackerRank
-- Web Design for Beginners — University of Moratuwa
-- Python for Beginners — University of Moratuwa
+- Cloud Essentials - IBM
+- Python for Data Science - IBM
+- SQL and Relational Databases 101 - IBM
+- SQL (Advanced) - HackerRank
+- Web Design for Beginners - University of Moratuwa
+- Python for Beginners - University of Moratuwa
 
 ---
 
 ## Beyond Development
 
-- **Co-Director of IT** — Rotaract Club of Alumni of University of Moratuwa (2026/27)
-- **Editorial Committee Member** — IEEE Robotics and Automation Society, University of Moratuwa (2025/26)
-- **Committee Member** — IEEE Communications Society, University of Moratuwa (2025/26)
+- **Co-Director of IT** - Rotaract Club of Alumni of University of Moratuwa (2026/27)
+- **Editorial Committee Member** - IEEE Robotics and Automation Society, University of Moratuwa (2025/26)
+- **Committee Member** - IEEE Communications Society, University of Moratuwa (2025/26)
 
 ---
 
